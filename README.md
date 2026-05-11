@@ -1,6 +1,6 @@
 # Weather App
 
-A beautiful, responsive weather app built with pure HTML, CSS, and JavaScript.
+A beautiful, responsive weather website built with pure HTML, CSS, and JavaScript.
 Live weather data is fetched from the OpenWeatherMap API.
 
 ## Features

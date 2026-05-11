@@ -1,4 +1,4 @@
-# Weather App
+# Weather Report
 
 A beautiful, responsive weather website built with pure HTML, CSS, and JavaScript.
 Live weather data is fetched from the OpenWeatherMap API.
